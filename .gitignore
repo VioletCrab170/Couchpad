@@ -1,0 +1,26 @@
+# Gradle / Android
+.gradle/
+build/
+local.properties
+.kotlin/
+captures/
+.cxx/
+*.apk
+*.aab
+!dist/*.apk
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# PC agent build output (release copies live in dist/)
+agent/bin/
+agent/__pycache__/
+
+# End-to-end test recordings and test agent builds
+e2e/out/
+
+# OS
+.DS_Store
+Thumbs.db

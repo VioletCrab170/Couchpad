@@ -1,0 +1,17 @@
+# Normalise text to LF in the repo; check out with native endings.
+* text=auto
+
+# Windows scripts keep CRLF so PowerShell and cmd are happy.
+*.ps1  text eol=crlf
+*.bat  text eol=crlf
+*.cs   text eol=crlf
+
+# The Unix wrapper must stay LF.
+gradlew text eol=lf
+
+# Binaries
+*.exe  binary
+*.apk  binary
+*.jar  binary
+*.ttf  binary
+*.png  binary
